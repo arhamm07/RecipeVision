@@ -1,0 +1,23 @@
+[
+  "pizza", "burger", "steak", "sushi", "pasta", "salad", "curry", "dumpling",
+  "cake", "bread", "rice", "noodle", "sandwich", "taco", "burrito", "pancake",
+  "waffle", "chicken", "beef", "pork", "fish", "shrimp", "lobster", "egg",
+  "cheese", "tomato", "onion", "garlic", "carrot", "potato", "broccoli",
+  "spinach", "avocado", "banana", "apple", "orange", "strawberry", "blueberry",
+  "lemon", "lime", "cucumber", "pepper", "mushroom", "corn", "pea", "bean",
+  "lentil", "olive", "herb", "butter", "cream", "sauce", "soup", "stew",
+  "grill", "roast", "bake", "fry", "boil", "steam", "food",
+  "biryani", "masala", "dosa", "idli", "samosa", "paneer", "tikka", "naan", "roti", "paratha", "chole", "dal", "vindaloo", "korma", "tandoori",
+  "dim sum", "fried rice", "chow mein", "kung pao", "mapo tofu", "hotpot", "wonton", "bao", "peking duck", "lo mein",
+  "ramen", "udon", "soba", "tempura", "teriyaki", "yakitori", "katsu", "sashimi", "onigiri", "miso", "okonomiyaki", "takoyaki",
+  "kimchi", "bibimbap", "bulgogi", "japchae", "tteokbokki", "kimbap", "jjigae",
+  "pad thai", "green curry", "red curry", "tom yum", "tom kha", "satay", "larb", "mango sticky rice",
+  "pho", "banh mi", "bun bo hue", "goi cuon", "com tam",
+  "enchilada", "quesadilla", "guacamole", "salsa", "pozole", "chilaquiles", "mole", "tamale",
+  "hummus", "falafel", "shawarma", "kebab", "tabbouleh", "fattoush", "baba ganoush", "manakeesh", "labneh",
+  "gyro", "tzatziki", "souvlaki", "moussaka", "paella", "risotto", "bruschetta", "caprese", "gnocchi",
+  "jollof", "tagine", "couscous", "injera", "doro wat", "biltong", "bobotie", "suya",
+  "bbq", "hot dog", "mac and cheese", "cornbread", "gumbo", "jambalaya", "chili", "clam chowder",
+  "pierogi", "schnitzel", "goulash", "fondue", "ratatouille", "croissant", "crêpe", "baguette", "tapas", "bratwurst",
+  "tiramisu", "gelato", "panna cotta", "baklava", "halva", "gulab jamun", "jalebi", "ladoo", "rasgulla", "cheesecake", "brownie", "donut", "cookie"
+]
