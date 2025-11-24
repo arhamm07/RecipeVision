@@ -271,7 +271,3 @@ If you encounter any issues or have questions:
 3. Create a new issue with detailed information about your problem
 
 ---
-
-**Made with ❤️ and 🤖 by the RecipeVision Team**
-
-*Transform your cooking experience with the power of artificial intelligence.*
