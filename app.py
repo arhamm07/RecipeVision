@@ -1,3 +1,5 @@
+from recipevision import config
+
 import faiss
 import numpy as np
 import pandas as pd
@@ -14,7 +16,7 @@ import webbrowser
 from datetime import datetime
 
 class RecipeRetriever:
-    def __init__(self, model_name='clip-ViT-B-32', device='cuda' if torch.cuda.is_available() else 'cpu'):
+    def __init__(self, model_name=config.CLIP_MODEL, device='cuda' if torch.cuda.is_available() else 'cpu'):
         print("Initializing the Recipe Retriever...")
         self.device = device
         
@@ -24,15 +26,15 @@ class RecipeRetriever:
         
         # --- Load Image Captioning Model ---
         print("Loading Image Captioning model...")
-        caption_model_id = "Salesforce/blip-image-captioning-base"
+        caption_model_id = config.BLIP_MODEL
         self.caption_processor = BlipProcessor.from_pretrained(caption_model_id)
         self.caption_model = BlipForConditionalGeneration.from_pretrained(caption_model_id)
         self.caption_model = self.caption_model.to(self.device)
         print("Captioning model loaded.")
         
         # --- Load Data and Indexes ---
-        self.df = pd.read_csv('Backend/pre_processed_recipes.csv').dropna(subset=['image_name']).reset_index(drop=True)
-        self.text_index = faiss.read_index(os.path.join('indexes', 'text_index.faiss'))
+        self.df = pd.read_csv(config.RECIPES).dropna(subset=['image_name']).reset_index(drop=True)
+        self.text_index = faiss.read_index(str(config.INDEX))
         
         if self.device == 'cuda' and hasattr(faiss, 'get_num_gpus') and faiss.get_num_gpus() > 0:
             print("Moving FAISS index to GPU...")
@@ -63,7 +65,7 @@ class RecipeRetriever:
         inputs = self.caption_processor(images=image, return_tensors="pt")
         pixel_values = inputs.pixel_values.to(self.device)
 
-        generated_ids = self.caption_model.generate(pixel_values=pixel_values, max_length=50)
+        generated_ids = self.caption_model.generate(pixel_values=pixel_values, max_length=config.CAPTION_LENGTH)
         generated_caption = self.caption_processor.batch_decode(generated_ids, skip_special_tokens=True)[0].strip()
         return generated_caption
 
