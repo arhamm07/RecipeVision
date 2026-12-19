@@ -100,3 +100,5 @@ temp/
 
 # Sentry Config File
 .sentryclirc
+.tests/
+__pycache__/

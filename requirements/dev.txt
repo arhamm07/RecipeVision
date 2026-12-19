@@ -1,0 +1,4 @@
+# HTTP tests mock inference. The service tests use torch.inference_mode.
+-r web.txt
+torch>=2.0.0
+ruff
